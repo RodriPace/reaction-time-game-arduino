@@ -26,7 +26,7 @@ are implemented and tested.
 
 ## Planned components
 
-- Arduino Uno
+
 - Push button
 - Joystick
 - Potentiometer for adjusting difficulty
